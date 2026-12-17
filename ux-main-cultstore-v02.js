@@ -173,13 +173,15 @@ react-router/dist/development/index.mjs:
    *)
 */
 
-/* Playground Loom card: click to play inline instead of leaving the site. */
+/* Playground Loom card: plays inline on click, with a play control over the poster. */
 (function(){
   try{
   var LOOM='a1e9c87e6a3f42a282b953f46b10c430';
   if(window.__pgLoomInit){return}window.__pgLoomInit=1;
   var css='.pg-card.pg-vid{grid-column:1/-1;min-height:0}'
-    +'.pg-card.pg-vid .pg-thumb{cursor:pointer}'
+    +'.pg-card.pg-vid .pg-thumb{max-height:380px;object-fit:cover;object-position:top center;cursor:pointer}'
+    +'.pg-vid-badge{position:absolute;width:76px;height:76px;border-radius:50%;background:var(--yellow);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);pointer-events:none;z-index:3}'
+    +'.pg-vid-badge:before{content:"";position:absolute;left:30px;top:23px;border-style:solid;border-width:13px 0 13px 21px;border-color:transparent transparent transparent var(--ink)}'
     +'.pg-card.pg-vid.is-playing{padding:12px;box-shadow:8px 8px 0 var(--ink)}'
     +'.pg-card.pg-vid.is-playing:hover{transform:none}'
     +'.pg-vid-embed{position:relative;width:100%;aspect-ratio:16/9;background:#000;border:2px solid var(--ink);overflow:hidden}'
@@ -190,7 +192,24 @@ react-router/dist/development/index.mjs:
     var s=document.createElement('style');s.id='pg-loom-css';s.textContent=css;
     (document.head||document.documentElement).appendChild(s);
   }
-  style();
+  function badge(){
+    var a=document.querySelector('a.pg-card.pg-vid');
+    if(!a||a.classList.contains('is-playing')){return}
+    var img=a.querySelector('img.pg-thumb');
+    if(!img||!img.offsetWidth){return}
+    var b=a.querySelector('.pg-vid-badge');
+    if(!b){b=document.createElement('span');b.className='pg-vid-badge';b.setAttribute('aria-hidden','true');a.appendChild(b)}
+    b.style.top=(img.offsetTop+Math.round(img.offsetHeight/2)-38)+'px';
+    b.style.left=(img.offsetLeft+Math.round(img.offsetWidth/2)-38)+'px';
+  }
+  var t=null;
+  function schedule(){clearTimeout(t);t=setTimeout(function(){style();badge()},250)}
+  style();badge();
+  window.addEventListener('load',schedule);
+  window.addEventListener('resize',schedule);
+  document.addEventListener('DOMContentLoaded',schedule);
+  setTimeout(schedule,1200);
+  try{new MutationObserver(schedule).observe(document.body,{childList:true,subtree:true})}catch(e){}
   document.addEventListener('click',function(e){
     var a=e.target&&e.target.closest?e.target.closest('a.pg-card[href*="'+LOOM+'"]'):null;
     if(!a||a.classList.contains('is-playing')){return}
