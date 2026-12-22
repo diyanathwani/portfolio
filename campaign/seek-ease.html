@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seek Ease | Spec campaign by Diya Nathwani</title>
+<meta name="description" content="Make mental wellness a habit, not an emergency.">
+<link rel="canonical" href="https://diyanathwani.site/campaign/seek-ease">
+<meta property="og:title" content="Seek Ease | Spec campaign by Diya Nathwani"><meta property="og:description" content="Make mental wellness a habit, not an emergency.">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#0d0d0f;--fg:#f2ece1;--dim:#a49b8d;--line:rgba(242,236,225,.16);--accent:#b9a6f2;--tint:rgba(185,166,242,.08)}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}img{max-width:100%}body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 5vw}
+.top{position:fixed;inset:0 0 auto 0;z-index:40;display:flex;justify-content:space-between;gap:20px;padding:14px 5vw;background:rgba(13,13,15,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);font:600 11px/1.4 'Space Mono',monospace;letter-spacing:.18em;text-transform:uppercase}
+.top a{text-decoration:none}.top .r{color:var(--dim)}
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.92) contrast(1.02)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,13,15,.55) 0,rgba(13,13,15,.15) 35%,rgba(13,13,15,.92) 100%)}
+.hero .in{position:relative;z-index:2;padding:0 5vw 7vh;width:100%;max-width:1180px;margin:0 auto}
+.eyebrow{font:600 11px/1.4 'Space Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px;text-shadow:0 1px 10px rgba(0,0,0,.9),0 0 24px rgba(0,0,0,.7)}
+.hero h1{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(46px,8.6vw,132px);line-height:.94;margin:0 0 18px;letter-spacing:-.02em}
+.hero .tag{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(20px,2.4vw,30px);line-height:1.3;color:var(--fg);max-width:820px;margin:0 0 26px}
+.hero .sub{max-width:660px;color:#e6ddd0;margin:0;text-shadow:0 1px 12px rgba(0,0,0,.75)}
+.meta{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0}
+.meta div{flex:1 1 180px;padding:18px 22px;border-right:1px solid var(--line)}
+.meta div:last-child{border-right:0}
+.meta b{display:block;font:600 10px/1.4 'Space Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);margin-bottom:6px}
+.meta span{font-size:15px}
+section{padding:11vh 0;border-bottom:1px solid var(--line)}
+h2{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(28px,3.6vw,50px);line-height:1.06;margin:0 0 22px;letter-spacing:-.01em}
+h2 .n{display:block;font:600 11px/1.4 'Space Mono',monospace;letter-spacing:.22em;color:var(--accent);margin-bottom:14px}
+.lead{font-size:clamp(19px,2vw,23px);line-height:1.5;color:#eae2d4}
+p{margin:0 0 16px;color:#d8cfc1}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.glance{width:100%;border-collapse:collapse}
+.glance th,.glance td{text-align:left;vertical-align:top;padding:15px 0;border-bottom:1px solid var(--line);font-size:16px}
+.glance th{width:34%%;font:600 10px/1.4 'Space Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);padding-top:18px}
+.pull{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3.4vw,44px);line-height:1.2;margin:34px 0;color:var(--fg);border-left:3px solid var(--accent);padding-left:26px}
+.mech{counter-reset:m;list-style:none;padding:0;margin:0;display:grid;gap:0}
+.mech li{counter-increment:m;position:relative;padding:24px 0 24px 68px;border-bottom:1px solid var(--line)}
+.mech li::before{content:counter(m,decimal-leading-zero);position:absolute;left:0;top:22px;font:600 12px/1.4 'Space Mono',monospace;letter-spacing:.1em;color:var(--accent)}
+.mech b{display:block;font-family:'Instrument Serif',Georgia,serif;font-size:21px;font-weight:400;margin-bottom:6px}
+.mech p{margin:0;font-size:16px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.shot img{width:100%%;display:block;aspect-ratio:3/2;object-fit:cover;background:#1a1a1e}
+.shot figcaption{font:600 11px/1.6 'Space Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);padding-top:12px}
+table.rows{width:100%%;border-collapse:collapse}
+table.rows th,table.rows td{text-align:left;vertical-align:top;padding:14px 18px 14px 0;border-bottom:1px solid var(--line);font-size:16px}
+table.rows th{font:600 10px/1.4 'Space Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+.risk{padding-left:0;list-style:none;margin:0}
+.risk li{padding:14px 0 14px 26px;border-bottom:1px solid var(--line);position:relative}
+.risk li::before{content:"";position:absolute;left:0;top:24px;width:9px;height:9px;background:var(--accent)}
+.spec{background:var(--tint);border:1px solid var(--line);padding:26px 28px;margin:0}
+.spec p{margin:0;font-size:15px;color:#e6ddce}
+.spec b{color:var(--fg)}
+.next{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;padding:7vh 0 10vh;font:600 11px/1.4 'Space Mono',monospace;letter-spacing:.16em;text-transform:uppercase}
+.next a{color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
+footer{padding:0 0 8vh;font:400 13px/1.7 'Space Mono',monospace;color:var(--dim)}
+@media(max-width:820px){.two,.shots{grid-template-columns:1fr}.hero{min-height:78vh}}
+</style></head><body>
+<div class="top"><a href="/">Diya Nathwani</a><span class="r">Project &middot; Black Swan Co.</span></div>
+<header class="hero"><img src="/campaign/se-hero.jpg" alt="A phone face down on a bedside table beside a notebook and a glass of water at night"><div class="in">
+<div class="eyebrow">Competition entry &middot; Mental wellness, product strategy &middot; India</div>
+<h1>Seek Ease</h1><p class="tag">Make mental wellness a habit, not an emergency.</p><p class="sub">A product and go-to-market concept for a mental wellness app that earns trust in small daily steps before it asks anyone to be vulnerable.</p></div></header>
+<div class="meta"><div><b>Brand</b><span>Black Swan Co.</span></div><div><b>Category</b><span>Mental wellness, product strategy</span></div><div><b>Market</b><span>India</span></div><div><b>Status</b><span>Runner-up, Spirit at Parivartan 23, IIT Delhi</span></div></div>
+<div class="wrap">
+<section><h2><span class="n">01 / At a glance</span>The whole idea, in five lines.</h2><table class="glance"><tr><th>What it is</th><td>A mental wellness app concept and go-to-market plan for Black Swan Co., built for a case competition at IIT Delhi.</td></tr><tr><th>The moment</th><td>The treatment gap in India is not a discovery problem. The brief worked from the figures that around one in ten Indians lives with a mental health condition and that most of them never reach any service, with a severe shortage of trained professionals outside a few cities.</td></tr><tr><th>The real barrier</th><td>Trust, not awareness. People do not avoid help because they have not heard of therapy. They avoid it because they are afraid of being seen, tagged or talked about.</td></tr><tr><th>The idea</th><td>A habit first, a helpline second: small daily rituals that ask for nothing, and escalation paths that only open once trust exists.</td></tr><tr><th>The design move</th><td>Community managers who are psychology students, and anonymous avatars for counselling, so the first conversation does not require a face.</td></tr></table></section>
+<section><h2><span class="n">02 / The moment</span>What was happening when I wrote this.</h2><div class="two"><div><p>The numbers in the brief were blunt. Around 10.6 percent of India's population lives with a mental health condition, and the majority of those who need care never receive any. The professional supply is thin and concentrated: a fraction of a psychiatrist per hundred thousand people, fewer clinical psychologists, and almost no community-level service outside the metros.</p><p>So the obvious conclusion, that India needs more awareness, is the wrong one. Awareness is not the bottleneck. People know what therapy is. What stops them is the cost of being known as someone who needs it: the family group chat, the cousin who talks, the employer who finds out, the neighbour who is also a patient in the same waiting room.</p></div><div><p class="lead">A mental wellness app does not compete with other apps. It competes with the fear of being seen walking into a clinic.</p></div></div></section>
+<section><h2><span class="n">03 / The observation</span>What everyone can see but nobody is using.</h2><p class="lead">The three levels of the problem, physical, psychological and social, kept collapsing into one sentence from the research: you do not trust the person sharing, you anticipate wide sharing. The social fear is not a soft barrier to be handled by tone of voice. It is the product requirement.</p><div class="pull">Nobody opens a mental health app for the first time in a good week.</div><p>If the first thing an app asks for is vulnerability, most people will close it. Trust has to be earned in small, low-stakes rituals that ask for nothing, and the heavier features, community, counselling, escalation, only work once that habit exists.</p></section>
+<section><h2><span class="n">04 / The idea</span>Habit first, help second.</h2><p class="tag" style="margin-bottom:20px">Seek Ease.</p><p class="lead">Seek Ease is built as a daily habit that happens to be good for you: a mood check, a two-minute journal, a game, a piece of music, a small goal. None of it asks you to admit anything. The heavier layers sit behind that habit: an anonymous community moderated by psychology students, counselling through avatars so the first session does not require a face, and a panic button that routes to a real person rather than a breathing exercise. The promise is not treatment. It is a habit that makes asking for help easier when the week is bad.</p></section>
+<section><h2><span class="n">05 / The mechanic</span>How it actually runs.</h2><ol class="mech"><li><b>The daily ritual</b><p>One tap to log a mood, one line of journal, one short activity. Ninety seconds, no streaks that punish you for missing a day, and nothing that reads as a clinical assessment.</p></li><li><b>The anonymous community</b><p>Moderated by undergraduate and postgraduate psychology students, with the app flagging users who look like they need a moderator before they ask for one. Anonymity is the feature, not a setting.</p></li><li><b>Counselling without a face</b><p>Avatar-based sessions, so the first conversation can happen before anyone is ready to be seen. Verified professionals, booked in-app, with the option to move to a real room later.</p></li><li><b>The escalation path</b><p>A panic button that reaches an emergency contact or a professional, clearly labelled with what it does and does not do. It is the one feature that must never be decorative.</p></li></ol></section>
+<section><h2><span class="n">06 / What it looks like</span>Two frames from the campaign.</h2><div class="shots"><figure class="shot" style="grid-column:1/-1"><img src="/campaign/se-hero.jpg" alt="The product's real moment: a bad night, a phone, and something that asks very little of you"><figcaption>The product's real moment: a bad night, a phone, and something that asks very little of you</figcaption></figure></div></section>
+<section><h2><span class="n">07 / Where it runs</span>Channel by channel, phase by phase.</h2><table class="rows"><tr><th>Concept</th><td>Market sizing, the three-level problem, competitor review and the app's feature set, presented as a full go-to-market rather than a wireframe.</td></tr><tr><th>Pilot</th><td>One campus first, with psychology students as community managers, because a campus gives density, a supply of moderators and a population already under pressure.</td></tr><tr><th>Scale</th><td>Tier 1 and 2 cities, with the community model localised and the professional network expanded city by city rather than nationally at once.</td></tr></table></section>
+<section><h2><span class="n">08 / How we would know</span>What I would measure, and against what.</h2><table class="rows"><tr><th>Day 7 and day 30 retention</th><td>The only honest test of a habit product. If the daily ritual does not survive a month, nothing behind it matters.</td></tr><tr><th>First ritual completed</th><td>Share of new users who finish one ritual in the first session, which is the real activation event.</td></tr><tr><th>Escalation rate</th><td>How many habitual users move from rituals to community or counselling, which is what the product exists to cause.</td></tr><tr><th>Community response time</th><td>Minutes to first reply on a post flagged as high-risk, tracked as a safety metric and not a growth one.</td></tr></table></section>
+<section><h2><span class="n">09 / What could go wrong</span>The things I would fight about before we shot anything.</h2><ul class="risk"><li>Safety first. A panic button that leads nowhere is worse than no panic button, so escalation routes and response times have to be built before the feature is advertised.</li><li>No clinical claims. The product can support a habit and route people to professionals; it cannot imply it diagnoses, treats or replaces care, and the copy has to hold that line everywhere.</li><li>Privacy is the product. Anonymity only works if the data model makes it real, and a mental health app that leaks is finished in one news cycle.</li></ul></section>
+<section><div class="spec"><p><b>Project work.</b> A mental wellness app concept and go-to-market plan for Black Swan Co., built as a case competition entry at IIT Delhi, where it was runner-up. The concept, the habit-first argument and the community model are the work of that entry. The photograph is generated to show art direction. The health figures quoted are the ones the brief worked from, not findings of my own, and nothing here is medical advice.</p></div></section>
+<nav class="next"><a href="/campaign/">All campaigns</a><a href="/work/">Every campaign and case study, in one list</a><a href="/campaign/creatorverse">Luck Shouldn't Decide Fame &rarr;</a> <a href="/campaign/heltr-skeltr">The Product Is the Paperwork &rarr;</a> <a href="/campaign/hybe">Made of Both &rarr;</a> <a href="/campaign/john-lewis">Gran Caves for All &rarr;</a> <a href="/campaign/multi-strategy">Five Ways In &rarr;</a> <a href="/campaign/nukkad-se-netflix">Nukkad se Netflix &rarr;</a> <a href="/campaign/powerade">The Sweat Receipt &rarr;</a> <a href="/campaign/pristilo">The Other Thirty &rarr;</a> <a href="/campaign/skims">Open Doors &rarr;</a> <a href="/campaign/zayke-ki-mehek">Zayke Ki Mehek &rarr;</a></nav>
+<footer>Concept and strategy by Diya Nathwani. Written in 2026.</footer>
+</div></body></html>
