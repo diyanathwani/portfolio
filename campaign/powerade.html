@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Sweat Receipt | Spec campaign by Diya Nathwani</title>
+<meta name="description" content="Every drop is a receipt.">
+<link rel="canonical" href="https://diyanathwani.site/campaign/powerade">
+<meta property="og:title" content="The Sweat Receipt | Spec campaign by Diya Nathwani"><meta property="og:description" content="Every drop is a receipt.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#0d0d0f;--fg:#f2ece1;--dim:#a49b8d;--line:rgba(242,236,225,.16);--accent:#4fd1c5;--tint:rgba(79,209,197,.07)}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 5vw}
+.top{position:fixed;inset:0 0 auto 0;z-index:40;display:flex;justify-content:space-between;gap:20px;padding:14px 5vw;background:rgba(13,13,15,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);font:600 11px/1.4 'JetBrains Mono',monospace;letter-spacing:.18em;text-transform:uppercase}
+.top a{text-decoration:none}.top .r{color:var(--dim)}
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.92) contrast(1.02)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,13,15,.55) 0,rgba(13,13,15,.15) 35%,rgba(13,13,15,.92) 100%)}
+.hero .in{position:relative;z-index:2;padding:0 5vw 7vh;width:100%;max-width:1180px;margin:0 auto}
+.eyebrow{font:600 11px/1.4 'JetBrains Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+.hero h1{font-family:'Archivo',sans-serif;font-weight:700;font-size:clamp(46px,8.6vw,132px);line-height:.94;margin:0 0 18px;letter-spacing:-.02em}
+.hero .tag{font-family:'Archivo',sans-serif;font-style:italic;font-size:clamp(20px,2.4vw,30px);line-height:1.3;color:var(--fg);max-width:820px;margin:0 0 26px}
+.hero .sub{max-width:660px;color:#ded5c7;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0}
+.meta div{flex:1 1 180px;padding:18px 22px;border-right:1px solid var(--line)}
+.meta div:last-child{border-right:0}
+.meta b{display:block;font:600 10px/1.4 'JetBrains Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);margin-bottom:6px}
+.meta span{font-size:15px}
+section{padding:11vh 0;border-bottom:1px solid var(--line)}
+h2{font-family:'Archivo',sans-serif;font-weight:700;font-size:clamp(28px,3.6vw,50px);line-height:1.06;margin:0 0 22px;letter-spacing:-.01em}
+h2 .n{display:block;font:600 11px/1.4 'JetBrains Mono',monospace;letter-spacing:.22em;color:var(--accent);margin-bottom:14px}
+.lead{font-size:clamp(19px,2vw,23px);line-height:1.5;color:#eae2d4}
+p{margin:0 0 16px;color:#d8cfc1}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.glance{width:100%;border-collapse:collapse}
+.glance th,.glance td{text-align:left;vertical-align:top;padding:15px 0;border-bottom:1px solid var(--line);font-size:16px}
+.glance th{width:34%%;font:600 10px/1.4 'JetBrains Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);padding-top:18px}
+.pull{font-family:'Archivo',sans-serif;font-style:italic;font-size:clamp(24px,3.4vw,44px);line-height:1.2;margin:34px 0;color:var(--fg);border-left:3px solid var(--accent);padding-left:26px}
+.mech{counter-reset:m;list-style:none;padding:0;margin:0;display:grid;gap:0}
+.mech li{counter-increment:m;position:relative;padding:24px 0 24px 68px;border-bottom:1px solid var(--line)}
+.mech li::before{content:counter(m,decimal-leading-zero);position:absolute;left:0;top:22px;font:600 12px/1.4 'JetBrains Mono',monospace;letter-spacing:.1em;color:var(--accent)}
+.mech b{display:block;font-family:'Archivo',sans-serif;font-size:21px;font-weight:700;margin-bottom:6px}
+.mech p{margin:0;font-size:16px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.shot img{width:100%%;display:block;aspect-ratio:3/2;object-fit:cover;background:#1a1a1e}
+.shot figcaption{font:600 11px/1.6 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);padding-top:12px}
+table.rows{width:100%%;border-collapse:collapse}
+table.rows th,table.rows td{text-align:left;vertical-align:top;padding:14px 18px 14px 0;border-bottom:1px solid var(--line);font-size:16px}
+table.rows th{font:600 10px/1.4 'JetBrains Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+.risk{padding-left:0;list-style:none;margin:0}
+.risk li{padding:14px 0 14px 26px;border-bottom:1px solid var(--line);position:relative}
+.risk li::before{content:"";position:absolute;left:0;top:24px;width:9px;height:9px;background:var(--accent)}
+.spec{background:var(--tint);border:1px solid var(--line);padding:26px 28px;margin:0}
+.spec p{margin:0;font-size:15px;color:#e6ddce}
+.spec b{color:var(--fg)}
+.next{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;padding:7vh 0 10vh;font:600 11px/1.4 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase}
+.next a{color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
+footer{padding:0 0 8vh;font:400 13px/1.7 'JetBrains Mono',monospace;color:var(--dim)}
+@media(max-width:820px){.two,.shots{grid-template-columns:1fr}.hero{min-height:78vh}}
+</style></head><body>
+<div class="top"><a href="/">Diya Nathwani</a><span class="r">Spec concept &middot; Powerade</span></div>
+<header class="hero"><img src="/campaign/img/pw-hero.jpg" alt="Runner holding a printed receipt, sweat on the forearm, stadium lights behind"><div class="in">
+<div class="eyebrow">Spec campaign &middot; Sports drink &middot; Global, run-club led</div>
+<h1>The Sweat Receipt</h1><p class="tag">Every drop is a receipt.</p><p class="sub">A run-club campaign that prints what your body spent at the finish line, then turns the receipts into the advertising.</p></div></header>
+<div class="meta"><div><b>Brand</b><span>Powerade</span></div><div><b>Category</b><span>Sports drink</span></div><div><b>Market</b><span>Global, run-club led</span></div><div><b>Status</b><span>Spec concept, not commissioned</span></div></div>
+<div class="wrap">
+<section><h2><span class="n">01 / At a glance</span>The whole idea, in five lines.</h2><table class="glance"><tr><th>Brand</th><td>Powerade, run club partnerships</td></tr><tr><th>The moment</th><td>The category has spent forty years claiming what you lose. The fastest growing behaviour in sport is not watching it, it is doing it badly with other people.</td></tr><tr><th>Audience</th><td>Run clubs, first-time racers and the 5am WhatsApp group, roughly 20 to 35.</td></tr><tr><th>The ask</th><td>Make sweat the proof of the work instead of the awkward part of the ad.</td></tr><tr><th>The mechanic</th><td>A sweat patch and a till printer at the finish line. The receipts become the posters.</td></tr></table></section>
+<section><h2><span class="n">02 / The moment</span>What was happening when I wrote this.</h2><div class="two"><div><p>Sports drink advertising has one claim and one picture. The claim is what you lose when you sweat. The picture is a bottle, a splash, a stadium, and somebody who is paid to look fast. The claim is true and completely invisible, because everyone in the category says it.</p><p>Meanwhile the behaviour has moved. The growth is not in watching football, it is in run clubs, five-a-side, hyrox and the group chat that gets eleven people to a park at 5am. Those people sweat for real, in ordinary clothes, and nobody in the category photographs them, because sweat looks better on someone with a sponsorship.</p></div><div><p class="lead">The audience has moved from watching sport to doing it. The advertising has not moved with them.</p></div></div></section>
+<section><h2><span class="n">03 / The observation</span>What everyone can see but nobody is using.</h2><p class="lead">A receipt is the least glamorous object in sport and the most honest one. It says exactly what you spent and exactly what you got, and nobody argues with it.</p><div class="pull">Sweat is the only receipt a body issues for effort.</div><p>If sweat is a receipt, the brand that prints it owns the proof. Not another claim about electrolytes, a record of what the body actually paid, in the runner's own numbers.</p></section>
+<section><h2><span class="n">04 / The idea</span>Print the sweat.</h2><p class="tag" style="margin-bottom:20px">The Sweat Receipt.</p><p class="lead">At partner run clubs, a sweat patch and a weigh-in measure what each runner actually loses over the session, and a thermal printer at the finish line prints it as a till receipt: minutes, kilometres, litres, sodium, and one line at the bottom that says paid in full. The receipts are collected, scanned and blown up as out of home, each one credited to a real runner and a real club. Powerade stops claiming replenishment and starts showing the bill.</p></section>
+<section><h2><span class="n">05 / The mechanic</span>How it actually runs.</h2><ol class="mech"><li><b>The patch</b><p>A sweat rate patch plus a pre and post weigh-in, run by the club's own coaches so it reads as training rather than sampling.</p></li><li><b>The printer</b><p>A thermal printer on a trestle at the finish, printing one receipt per runner in under twenty seconds. The paper is the souvenir.</p></li><li><b>The wall</b><p>Every receipt is scanned and added to a live wall on the brand's site, searchable by club and city, so the proof accumulates instead of disappearing.</p></li><li><b>The posters</b><p>The fifty most striking receipts become out of home in the cities where they were printed, with the runner's first name and the club's crest, on signed permission.</p></li></ol></section>
+<section><h2><span class="n">06 / What it looks like</span>Two frames from the campaign.</h2><div class="shots"><figure class="shot"><img src="/campaign/img/pw-hero.jpg" alt="The receipt, straight out of the printer, still warm"><figcaption>The receipt, straight out of the printer, still warm</figcaption></figure><figure class="shot"><img src="/campaign/img/pw-run.jpg" alt="The run that the receipt exists to prove"><figcaption>The run that the receipt exists to prove</figcaption></figure></div></section>
+<section><h2><span class="n">07 / Where it runs</span>Channel by channel, phase by phase.</h2><table class="rows"><tr><th>Spring</th><td>Build with ten clubs in three cities. Patch, printer, coach training, and a control group of clubs with no activation.</td></tr><tr><th>Summer</th><td>National break: receipts as out of home, product bundles at club sessions, and the wall live.</td></tr><tr><th>Autumn</th><td>Open the wall to any club that wants to run a session, and publish the city totals as the brand's own report on how much the country sweated.</td></tr></table></section>
+<section><h2><span class="n">08 / How we would know</span>What I would measure, and against what.</h2><table class="rows"><tr><th>Trial at clubs</th><td>Units per session in activated clubs against control clubs, target a 30 percent lift.</td></tr><tr><th>Receipt shares</th><td>Runners photographing and posting their own receipt, target 1 in 5 participants.</td></tr><tr><th>Club sign-ups</th><td>New clubs joining the programme, target 150 in the first season.</td></tr><tr><th>Brand search</th><td>Lift in brand search in the three launch cities, measured against the rest of the country.</td></tr></table></section>
+<section><h2><span class="n">09 / What could go wrong</span>The things I would fight about before we shot anything.</h2><ul class="risk"><li>Sweat at scale can read as gross. Every asset has to be shot like sport, close and human, never like a medical test.</li><li>Sensor and hydration claims need the brand's regulatory sign-off before a single receipt prints. A number on paper is a claim.</li><li>If the number means nothing to the runner, the idea is a stunt. The receipt has to tell them something they did not know about their own session.</li></ul></section>
+<section><div class="spec"><p><b>Spec work.</b> This is a concept I wrote as if I were the brand content strategist. It is not commissioned and has not been executed with them. Photography here is generated to show art direction, not documented campaign work. Every number is a target or a benchmark, never a result.</p></div></section>
+<nav class="next"><a href="/campaign/">All campaigns</a><a href="/work/">Every campaign and case study, in one list</a><a href="/campaign/hybe">Made of Both &rarr;</a> <a href="/campaign/john-lewis">Gran Caves for All &rarr;</a> <a href="/campaign/pristilo">The Other Thirty &rarr;</a> <a href="/campaign/skims">Open Doors &rarr;</a></nav>
+<footer>Concept and strategy by Diya Nathwani. Written in December 2026.</footer>
+</div></body></html>

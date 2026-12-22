@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gran Caves for All | Spec campaign by Diya Nathwani</title>
+<meta name="description" content="The best room in the house is the one they built with a bedsheet.">
+<link rel="canonical" href="https://diyanathwani.site/campaign/john-lewis">
+<meta property="og:title" content="Gran Caves for All | Spec campaign by Diya Nathwani"><meta property="og:description" content="The best room in the house is the one they built with a bedsheet.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lora:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#0d0d0f;--fg:#f2ece1;--dim:#a49b8d;--line:rgba(242,236,225,.16);--accent:#c8a15a;--tint:rgba(200,161,90,.08)}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 Lora,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 5vw}
+.top{position:fixed;inset:0 0 auto 0;z-index:40;display:flex;justify-content:space-between;gap:20px;padding:14px 5vw;background:rgba(13,13,15,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);font:600 11px/1.4 'IBM Plex Mono',monospace;letter-spacing:.18em;text-transform:uppercase}
+.top a{text-decoration:none}.top .r{color:var(--dim)}
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.92) contrast(1.02)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,13,15,.55) 0,rgba(13,13,15,.15) 35%,rgba(13,13,15,.92) 100%)}
+.hero .in{position:relative;z-index:2;padding:0 5vw 7vh;width:100%;max-width:1180px;margin:0 auto}
+.eyebrow{font:600 11px/1.4 'IBM Plex Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+.hero h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(46px,8.6vw,132px);line-height:.94;margin:0 0 18px;letter-spacing:-.02em}
+.hero .tag{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(20px,2.4vw,30px);line-height:1.3;color:var(--fg);max-width:820px;margin:0 0 26px}
+.hero .sub{max-width:660px;color:#ded5c7;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0}
+.meta div{flex:1 1 180px;padding:18px 22px;border-right:1px solid var(--line)}
+.meta div:last-child{border-right:0}
+.meta b{display:block;font:600 10px/1.4 'IBM Plex Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);margin-bottom:6px}
+.meta span{font-size:15px}
+section{padding:11vh 0;border-bottom:1px solid var(--line)}
+h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(28px,3.6vw,50px);line-height:1.06;margin:0 0 22px;letter-spacing:-.01em}
+h2 .n{display:block;font:600 11px/1.4 'IBM Plex Mono',monospace;letter-spacing:.22em;color:var(--accent);margin-bottom:14px}
+.lead{font-size:clamp(19px,2vw,23px);line-height:1.5;color:#eae2d4}
+p{margin:0 0 16px;color:#d8cfc1}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.glance{width:100%;border-collapse:collapse}
+.glance th,.glance td{text-align:left;vertical-align:top;padding:15px 0;border-bottom:1px solid var(--line);font-size:16px}
+.glance th{width:34%%;font:600 10px/1.4 'IBM Plex Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);padding-top:18px}
+.pull{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(24px,3.4vw,44px);line-height:1.2;margin:34px 0;color:var(--fg);border-left:3px solid var(--accent);padding-left:26px}
+.mech{counter-reset:m;list-style:none;padding:0;margin:0;display:grid;gap:0}
+.mech li{counter-increment:m;position:relative;padding:24px 0 24px 68px;border-bottom:1px solid var(--line)}
+.mech li::before{content:counter(m,decimal-leading-zero);position:absolute;left:0;top:22px;font:600 12px/1.4 'IBM Plex Mono',monospace;letter-spacing:.1em;color:var(--accent)}
+.mech b{display:block;font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:500;margin-bottom:6px}
+.mech p{margin:0;font-size:16px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.shot img{width:100%%;display:block;aspect-ratio:3/2;object-fit:cover;background:#1a1a1e}
+.shot figcaption{font:600 11px/1.6 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);padding-top:12px}
+table.rows{width:100%%;border-collapse:collapse}
+table.rows th,table.rows td{text-align:left;vertical-align:top;padding:14px 18px 14px 0;border-bottom:1px solid var(--line);font-size:16px}
+table.rows th{font:600 10px/1.4 'IBM Plex Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+.risk{padding-left:0;list-style:none;margin:0}
+.risk li{padding:14px 0 14px 26px;border-bottom:1px solid var(--line);position:relative}
+.risk li::before{content:"";position:absolute;left:0;top:24px;width:9px;height:9px;background:var(--accent)}
+.spec{background:var(--tint);border:1px solid var(--line);padding:26px 28px;margin:0}
+.spec p{margin:0;font-size:15px;color:#e6ddce}
+.spec b{color:var(--fg)}
+.next{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;padding:7vh 0 10vh;font:600 11px/1.4 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase}
+.next a{color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
+footer{padding:0 0 8vh;font:400 13px/1.7 'IBM Plex Mono',monospace;color:var(--dim)}
+@media(max-width:820px){.two,.shots{grid-template-columns:1fr}.hero{min-height:78vh}}
+</style></head><body>
+<div class="top"><a href="/">Diya Nathwani</a><span class="r">Spec concept &middot; John Lewis</span></div>
+<header class="hero"><img src="/campaign/img/jl-hero.jpg" alt="Grandparents building a bedsheet den in a small living room at dusk"><div class="in">
+<div class="eyebrow">Spec campaign &middot; Christmas retail &middot; UK</div>
+<h1>Gran Caves for All</h1><p class="tag">The best room in the house is the one they built with a bedsheet.</p><p class="sub">A Christmas campaign that sells three dens at three honest prices, so the gift becomes the afternoon and not the box.</p></div></header>
+<div class="meta"><div><b>Brand</b><span>John Lewis</span></div><div><b>Category</b><span>Christmas retail</span></div><div><b>Market</b><span>UK</span></div><div><b>Status</b><span>Spec concept, not commissioned</span></div></div>
+<div class="wrap">
+<section><h2><span class="n">01 / At a glance</span>The whole idea, in five lines.</h2><table class="glance"><tr><th>Brand</th><td>John Lewis and Partners, Christmas campaign</td></tr><tr><th>The moment</th><td>The one British ad the country reviews like a film, and the sharpest criticism of the last one was that it sold a fantasy only money can buy.</td></tr><tr><th>Audience</th><td>Grandparents who want to be the hero of Christmas without spending like it, and the adult children watching them try.</td></tr><tr><th>The ask</th><td>Sell the Christmas shop without the guilt the ad has already made people feel.</td></tr><tr><th>The mechanic</th><td>Three dens at three prices, built by real grandparents in their own houses, with a free build card at the till.</td></tr></table></section>
+<section><h2><span class="n">02 / The moment</span>What was happening when I wrote this.</h2><div class="two"><div><p>The John Lewis Christmas film is the one piece of British advertising that gets reviewed as culture: front pages, group chats, a league table of who cried. That is a gift and a trap. The bigger the film, the more it is read as a statement about how Christmas is supposed to look, and the loudest criticism of the last one was that the world it showed was a wealth fantasy. Love, priced.</p><p>Meanwhile the shop has to sell a gifting range to a country where the average grandparent is choosing between a big present and being present. The distance between the film's world and the customer's kitchen is where this campaign lives.</p></div><div><p class="lead">The most British thing about Christmas is pretending the present is not the point, then spending six weeks deciding on it. The campaign that wins lets people off that hook without asking them to spend less.</p></div></div></section>
+<section><h2><span class="n">03 / The observation</span>What everyone can see but nobody is using.</h2><p class="lead">Ask anyone over thirty what they remember about a childhood Christmas and they describe a room, not a present. A bedsheet over two chairs. A torch under the covers. The year the cousins slept on the floor. Nobody has ever said: the year I got the good one.</p><div class="pull">A bedsheet over two chairs outlives a 300 pound present in memory. That is not a sentiment, it is a shopping insight.</div><p>If memory is built out of rooms, the thing to sell is not a gift but an afternoon that ends in one. Price stops being a measure of love and becomes a constraint on the den, which is a much easier thing to spend money inside.</p></section>
+<section><h2><span class="n">04 / The idea</span>Three dens, three budgets, one grandparent who is the hero.</h2><p class="tag" style="margin-bottom:20px">Gran Caves for All.</p><p class="lead">John Lewis sells three Christmas rooms at three honest prices, each one a cave a grandparent can build with a child in an ordinary house: a Pillow Cave, a Bedsheet Cave, an Attic Cave. The hero film is not a film, it is three real grandparents in their own homes building one each, shot like documentary. The Oxford Street window becomes a den you can walk into. Nothing on the campaign says cheap. Everything on it says tonight.</p></section>
+<section><h2><span class="n">05 / The mechanic</span>How it actually runs.</h2><ol class="mech"><li><b>The three caves</b><p>A Pillow Cave under 25, a Bedsheet Cave under 75, an Attic Cave under 200. Each is a real, shoppable kit, and every instruction card opens with the line: you already own half of this.</p></li><li><b>The film</b><p>Sixty seconds, three houses, no actors, no orchestra until the last ten seconds. The camera stays at child height. The only product shot is the final frame: the card on the kitchen table, next to a mug.</p></li><li><b>The window</b><p>The Oxford Street window becomes one den, lit from inside, built from stock that is priced at the corner of the glass. Children are invited in to add a pillow and sign the wall.</p></li><li><b>The till card</b><p>A free hand-drawn A5 at every till: the three builds, step by step, with space for the child's name and the date. The card is the keepsake. The receipt is the media buy.</p></li></ol></section>
+<section><h2><span class="n">06 / What it looks like</span>Two frames from the campaign.</h2><div class="shots"><figure class="shot"><img src="/campaign/img/jl-hero.jpg" alt="The Bedsheet Cave, shot in a real living room, not a set"><figcaption>The Bedsheet Cave, shot in a real living room, not a set</figcaption></figure><figure class="shot"><img src="/campaign/img/jl-table.jpg" alt="The three tiers on one kitchen table: under 25, under 75, under 200"><figcaption>The three tiers on one kitchen table: under 25, under 75, under 200</figcaption></figure></div></section>
+<section><h2><span class="n">07 / Where it runs</span>Channel by channel, phase by phase.</h2><table class="rows"><tr><th>October</th><td>Build and shoot. Casting through grandparent groups and community halls rather than casting agencies. Three houses, three days, one crew of four.</td></tr><tr><th>November</th><td>The film breaks on the first weekend of the Christmas ad season, with a making-of cut on social the same night.</td></tr><tr><th>December</th><td>Window takeover, till cards in every store, and a nightly den of the day from customer photographs, shown on the store's own screens.</td></tr></table></section>
+<section><h2><span class="n">08 / How we would know</span>What I would measure, and against what.</h2><table class="rows"><tr><th>Gifting-guide traffic</th><td>Target 40 percent above last year, counted on sessions that reach a product page from the campaign.</td></tr><tr><th>Till card pickup</th><td>Counted at ten stores, target one card for every three Christmas transactions.</td></tr><tr><th>UGC volume</th><td>Posts under the campaign tag, target 2,000 in three weeks, with the best thirty printed and put in the window.</td></tr><tr><th>Brand consideration</th><td>The Christmas wave of the brand tracker, target a three point lift on a brand for people like me.</td></tr></table></section>
+<section><h2><span class="n">09 / What could go wrong</span>The things I would fight about before we shot anything.</h2><ul class="risk"><li>The wealth critique comes straight back if the cheapest cave looks like charity. The cheapest cave has to be the most desirable thing in the film, or the whole idea dies.</li><li>Grief. A campaign about grandparents at Christmas will land on people who have just lost one. The media plan needs a quiet version and the stores need the script before the film breaks.</li><li>Rights. Nothing here can borrow John Lewis's own film, characters or music. The idea has to stand on its own craft, and the film has to be made from scratch.</li></ul></section>
+<section><div class="spec"><p><b>Spec work.</b> This is a concept I wrote as if I were the brand content strategist. It is not commissioned and has not been executed with them. Photography here is generated to show art direction, not documented campaign work. Every number is a target or a benchmark, never a result.</p></div></section>
+<nav class="next"><a href="/campaign/">All campaigns</a><a href="/work/">Every campaign and case study, in one list</a><a href="/campaign/hybe">Made of Both &rarr;</a> <a href="/campaign/powerade">The Sweat Receipt &rarr;</a> <a href="/campaign/pristilo">The Other Thirty &rarr;</a> <a href="/campaign/skims">Open Doors &rarr;</a></nav>
+<footer>Concept and strategy by Diya Nathwani. Written in December 2026.</footer>
+</div></body></html>

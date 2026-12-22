@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Made of Both | Spec campaign by Diya Nathwani</title>
+<meta name="description" content="You were never one thing.">
+<link rel="canonical" href="https://diyanathwani.site/campaign/hybe">
+<meta property="og:title" content="Made of Both | Spec campaign by Diya Nathwani"><meta property="og:description" content="You were never one thing.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#0d0d0f;--fg:#f2ece1;--dim:#a49b8d;--line:rgba(242,236,225,.16);--accent:#ff5c8a;--tint:rgba(255,92,138,.08)}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 5vw}
+.top{position:fixed;inset:0 0 auto 0;z-index:40;display:flex;justify-content:space-between;gap:20px;padding:14px 5vw;background:rgba(13,13,15,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);font:600 11px/1.4 'Space Mono',monospace;letter-spacing:.18em;text-transform:uppercase}
+.top a{text-decoration:none}.top .r{color:var(--dim)}
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.92) contrast(1.02)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,13,15,.55) 0,rgba(13,13,15,.15) 35%,rgba(13,13,15,.92) 100%)}
+.hero .in{position:relative;z-index:2;padding:0 5vw 7vh;width:100%;max-width:1180px;margin:0 auto}
+.eyebrow{font:600 11px/1.4 'Space Mono',monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+.hero h1{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(46px,8.6vw,132px);line-height:.94;margin:0 0 18px;letter-spacing:-.02em}
+.hero .tag{font-family:'Space Grotesk',sans-serif;font-style:italic;font-size:clamp(20px,2.4vw,30px);line-height:1.3;color:var(--fg);max-width:820px;margin:0 0 26px}
+.hero .sub{max-width:660px;color:#ded5c7;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0}
+.meta div{flex:1 1 180px;padding:18px 22px;border-right:1px solid var(--line)}
+.meta div:last-child{border-right:0}
+.meta b{display:block;font:600 10px/1.4 'Space Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);margin-bottom:6px}
+.meta span{font-size:15px}
+section{padding:11vh 0;border-bottom:1px solid var(--line)}
+h2{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(28px,3.6vw,50px);line-height:1.06;margin:0 0 22px;letter-spacing:-.01em}
+h2 .n{display:block;font:600 11px/1.4 'Space Mono',monospace;letter-spacing:.22em;color:var(--accent);margin-bottom:14px}
+.lead{font-size:clamp(19px,2vw,23px);line-height:1.5;color:#eae2d4}
+p{margin:0 0 16px;color:#d8cfc1}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.glance{width:100%;border-collapse:collapse}
+.glance th,.glance td{text-align:left;vertical-align:top;padding:15px 0;border-bottom:1px solid var(--line);font-size:16px}
+.glance th{width:34%%;font:600 10px/1.4 'Space Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);padding-top:18px}
+.pull{font-family:'Space Grotesk',sans-serif;font-style:italic;font-size:clamp(24px,3.4vw,44px);line-height:1.2;margin:34px 0;color:var(--fg);border-left:3px solid var(--accent);padding-left:26px}
+.mech{counter-reset:m;list-style:none;padding:0;margin:0;display:grid;gap:0}
+.mech li{counter-increment:m;position:relative;padding:24px 0 24px 68px;border-bottom:1px solid var(--line)}
+.mech li::before{content:counter(m,decimal-leading-zero);position:absolute;left:0;top:22px;font:600 12px/1.4 'Space Mono',monospace;letter-spacing:.1em;color:var(--accent)}
+.mech b{display:block;font-family:'Space Grotesk',sans-serif;font-size:21px;font-weight:700;margin-bottom:6px}
+.mech p{margin:0;font-size:16px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.shot img{width:100%%;display:block;aspect-ratio:3/2;object-fit:cover;background:#1a1a1e}
+.shot figcaption{font:600 11px/1.6 'Space Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);padding-top:12px}
+table.rows{width:100%%;border-collapse:collapse}
+table.rows th,table.rows td{text-align:left;vertical-align:top;padding:14px 18px 14px 0;border-bottom:1px solid var(--line);font-size:16px}
+table.rows th{font:600 10px/1.4 'Space Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+.risk{padding-left:0;list-style:none;margin:0}
+.risk li{padding:14px 0 14px 26px;border-bottom:1px solid var(--line);position:relative}
+.risk li::before{content:"";position:absolute;left:0;top:24px;width:9px;height:9px;background:var(--accent)}
+.spec{background:var(--tint);border:1px solid var(--line);padding:26px 28px;margin:0}
+.spec p{margin:0;font-size:15px;color:#e6ddce}
+.spec b{color:var(--fg)}
+.next{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;padding:7vh 0 10vh;font:600 11px/1.4 'Space Mono',monospace;letter-spacing:.16em;text-transform:uppercase}
+.next a{color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
+footer{padding:0 0 8vh;font:400 13px/1.7 'Space Mono',monospace;color:var(--dim)}
+@media(max-width:820px){.two,.shots{grid-template-columns:1fr}.hero{min-height:78vh}}
+</style></head><body>
+<div class="top"><a href="/">Diya Nathwani</a><span class="r">Spec concept &middot; HYBE</span></div>
+<header class="hero"><img src="/campaign/img/hy-hero.jpg" alt="Two fans in a stadium crowd, one holding a hand-written banner, stage light behind them"><div class="in">
+<div class="eyebrow">Spec campaign &middot; Music and fandom &middot; Global tour</div>
+<h1>Made of Both</h1><p class="tag">You were never one thing.</p><p class="sub">A fandom campaign that photographs every fan as two halves: the city they come from and the stage they came for.</p></div></header>
+<div class="meta"><div><b>Brand</b><span>HYBE</span></div><div><b>Category</b><span>Music and fandom</span></div><div><b>Market</b><span>Global tour</span></div><div><b>Status</b><span>Spec concept, not commissioned</span></div></div>
+<div class="wrap">
+<section><h2><span class="n">01 / At a glance</span>The whole idea, in five lines.</h2><table class="glance"><tr><th>Brand</th><td>HYBE, global tour</td></tr><tr><th>The moment</th><td>K-pop fandom is the most organised, most photographed audience in entertainment, and the industry still films them as one sea of lights with no faces.</td></tr><tr><th>Audience</th><td>Fans who travel, queue, film, trade photocards and explain the group to their parents.</td></tr><tr><th>The ask</th><td>Turn the crowd from backdrop into cast, without making the artists smaller.</td></tr><tr><th>The mechanic</th><td>A two-light portrait booth at every venue, a two-city portrait series of the artists, and merch printed from the fan's own portrait while they wait.</td></tr></table></section>
+<section><h2><span class="n">02 / The moment</span>What was happening when I wrote this.</h2><div class="two"><div><p>K-pop has the most photographed audience in entertainment and the least photographed people in it. Tour films cut to the crowd for a reaction shot: a sea of lightsticks, one wide frame, no faces. The fans are the reason the tour exists and the one thing the camera never looks at properly.</p><p>The artists live the same split. Every member is made of Seoul and of wherever the plane just landed, and so is every fan in the room: the version of themselves at home, and the version in the crowd.</p></div><div><p class="lead">The most interesting thing in the building is the audience, and it is the only thing the cameras treat as wallpaper.</p></div></div></section>
+<section><h2><span class="n">03 / The observation</span>What everyone can see but nobody is using.</h2><p class="lead">Look at a fan's camera roll after a show. Half of it is the stage. The other half is the friend they came with, in the queue, in the rain, holding the banner. Nobody photographs the crowd, and the crowd is the product.</p><div class="pull">A fan is not a customer. A fan is a person with two homes.</div><p>If the fandom is bilingual, the campaign should be too: every asset made of two halves, the local and the Seoul, in one frame.</p></section>
+<section><h2><span class="n">04 / The idea</span>Double exposure, one portrait.</h2><p class="tag" style="margin-bottom:20px">Made of Both.</p><p class="lead">Made of Both photographs every fan twice inside one frame: once in the clothes and light of their own city, once in the light of the stage, composited into a single double exposure. The portraits play on the tour screens between songs, credited by city and never by name. The same treatment runs on the artists, each member shot in Seoul and in the city of the show, released as a two-city series in the week of each stop. At the merch counter, fans print their own double portrait while they wait for the encore.</p></section>
+<section><h2><span class="n">05 / The mechanic</span>How it actually runs.</h2><ol class="mech"><li><b>The booth</b><p>Two lights and one camera outside the venue: one frame in street light, one in stage light, composited live in under a minute.</p></li><li><b>The screen</b><p>Twenty fan portraits play on the tour screens between songs, credited by city. The crowd sees itself before it sees the next song.</p></li><li><b>The artist half</b><p>Each member is shot the same way, Seoul on one side, the tour city on the other, released as a weekly portrait in the run-up to each stop.</p></li><li><b>The counter</b><p>A print-on-demand station at the venue: your double portrait on a tote or a tee, collected before the encore, priced like merch and not like a photo booth.</p></li></ol></section>
+<section><h2><span class="n">06 / What it looks like</span>Two frames from the campaign.</h2><div class="shots"><figure class="shot"><img src="/campaign/img/hy-hero.jpg" alt="Two fans, one banner, one stage light"><figcaption>Two fans, one banner, one stage light</figcaption></figure><figure class="shot"><img src="/campaign/img/hy-crowd.jpg" alt="The phone in the crowd, filming the thing everyone came for"><figcaption>The phone in the crowd, filming the thing everyone came for</figcaption></figure></div></section>
+<section><h2><span class="n">07 / Where it runs</span>Channel by channel, phase by phase.</h2><table class="rows"><tr><th>Before the tour</th><td>Build the booth, lock the compositing so it never looks like a filter, and shoot the Seoul halves of every artist in one session.</td></tr><tr><th>Each stop</th><td>Booth live from doors open, portraits on the screens mid-show, artist portrait released the morning of the show.</td></tr><tr><th>After the tour</th><td>One film cut from every city's fan portraits, and a book of the double exposures sold as the tour's own record.</td></tr></table></section>
+<section><h2><span class="n">08 / How we would know</span>What I would measure, and against what.</h2><table class="rows"><tr><th>Booth participation</th><td>Target 8 percent of ticket holders per night, measured against the venue's gate.</td></tr><tr><th>Portrait shares</th><td>Portraits posted by fans within 48 hours, target one in three.</td></tr><tr><th>Merch attach</th><td>Portrait merch as a share of total merch spend, target 15 percent.</td></tr><tr><th>Streaming lift</th><td>Streams in each tour city in the week of the show, measured against the city's own baseline.</td></tr></table></section>
+<section><h2><span class="n">09 / What could go wrong</span>The things I would fight about before we shot anything.</h2><ul class="risk"><li>Likeness and minors. Every portrait needs a signed release, guardians present for under-18s, and a clear way to have a portrait deleted.</li><li>The double exposure can look like a phone filter. It has to be shot by a portrait photographer with real lights, or the whole idea collapses into a gimmick.</li><li>Nothing may imply artist endorsement of the fan portraits beyond what the label signs off, and the artists' own halves have to be approved image by image.</li></ul></section>
+<section><div class="spec"><p><b>Spec work.</b> This is a concept I wrote as if I were the brand content strategist. It is not commissioned and has not been executed with them. Photography here is generated to show art direction, not documented campaign work. Every number is a target or a benchmark, never a result.</p></div></section>
+<nav class="next"><a href="/campaign/">All campaigns</a><a href="/work/">Every campaign and case study, in one list</a><a href="/campaign/john-lewis">Gran Caves for All &rarr;</a> <a href="/campaign/powerade">The Sweat Receipt &rarr;</a> <a href="/campaign/pristilo">The Other Thirty &rarr;</a> <a href="/campaign/skims">Open Doors &rarr;</a></nav>
+<footer>Concept and strategy by Diya Nathwani. Written in December 2026.</footer>
+</div></body></html>
