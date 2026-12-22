@@ -29,7 +29,7 @@ Error generating stack: `+o.message+`
       <span class="r5-stat"><strong>252</strong> published pieces</span>
       <span class="r5-stat"><strong>61</strong> written from brief</span>
       <span class="r5-stat"><strong>109</strong> refreshed &amp; optimized</span>
-      <span class="r5-stat"><strong>3.5+</strong> years in content &amp; brand</span>
+      <span class="r5-stat"><strong>4</strong> years in content &amp; brand</span>
     </div>
   </div>
   <div class="r5-hero-photo">
